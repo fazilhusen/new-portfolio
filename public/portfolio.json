@@ -32,14 +32,18 @@
       "location": "Hyderabad, India",
       "isInternship": false,
       "bullets": [
-        "Experience in API Management using Apigee, delivering secure, scalable, and high available API solutions.",
-        "Strong expertise in API security, traffic management, authentication, and enterprise integrations for telecom domain.",
-        "Hands-on experience in API lifecycle management, production support, troubleshooting, and performance optimization across UAT and Production environments.",
-        "Implemented API security using OAuth 2.0, JWT, Regular Expression and threat protection policies for secure API transactions.",
-        "Developed and maintained a centralized Access Token API used across all gateway APIs, ensuring consistency and secure OAuth authentication.",
-        "Developed reusable Shared Flows, Flow Hooks, and traffic management policies to enhance API scalability, reliability, consistency, and operational efficiency across API proxies.",
+        "Java Backend Development: Built and maintained REST APIs and backend modules for a web application using Java Spring Boot.",
+        "Experience in API Management using Apigee, delivering secure, scalable, and high available API solutions.",      
+        "Managed database operations using Spring Data JPA, PostgreSQL and MySQL.",
+        "Wrote JUnit tests and used Postman for manual and automated testing of APIs and application code.",
+        "Used Git, Maven, Docker and CI/CD tools for source control, builds and deployments.",
+        "Apigee API Management: Delivered secure, scalable and highly available API solutions using Apigee API management.",
+        "Worked with Apigee X and Apigee Hybrid on API design, development, architecture, routing, versioning and life-cycle, including API Products, Developer Apps, Target Servers and Target Endpoints, with a focus on high availability and scalability.",
+        "Worked with authentication, authorization and traffic management using OAuth 2.0, JWT, API Key, VerifyAPIKey, BasicAuth, SpikeArrest, Quota, Cache, CORS, AssignMessage, RaiseFault, KVMs, Shared Flows and Flow Hooks.",
+        "Collaborated with security teams, business stakeholders, and external partners to deliver secure, scalable API integrations across UAT and Production environments.",
         "Created and maintained API documentation, improving collaboration and on-boarding efficiency.",
-        "Collaborated with security teams, business stakeholders, and external partners to deliver secure, scalable API integrations across UAT and Production environments."
+        "Performed API testing, monitoring, troubleshooting and production support using Postman, Apigee Trace, Apigee Analytics, ELK and Kibana, covering runtime monitoring, log analysis, latency analysis, performance optimization and RCA.",
+        "Followed Agile/Scrum and SDLC practices, using Jira and Confluence."
       ]
     },
     {
